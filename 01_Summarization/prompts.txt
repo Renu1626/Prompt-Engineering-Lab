@@ -1,0 +1,23 @@
+PROMPT ENGINEERING LAB
+TASK 1: TEXT SUMMARIZATION
+
+Version 1: Basic Prompt
+Summarize the given text in simple English. Keep the summary short and include only the main points.
+
+Version 2: Structured Prompt
+Read the given text carefully. Create a summary using the following structure:
+
+1. Main Topic
+2. Important Points
+3. Key Conclusion
+   Use simple English and avoid unnecessary information.
+
+Version 3: Advanced Prompt
+Act as a professional summarizer. Analyze the given text and create an accurate summary in 5 bullet points. Preserve important facts, names, dates and numbers. Avoid adding information that is not present in the original text.
+
+Evaluation Criteria:
+
+1. Accuracy
+2. Clarity
+3. Completeness
+4. Conciseness

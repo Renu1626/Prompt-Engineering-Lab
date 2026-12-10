@@ -1,0 +1,47 @@
+PROMPT ENGINEERING LAB
+TASK 3: PROFESSIONAL EMAIL WRITING
+
+Version 1: Basic Prompt
+
+Write a professional email based on the given situation.
+Use polite and simple English.
+Include a suitable subject and closing.
+
+
+Version 2: Structured Prompt
+
+Act as a professional email writer.
+Create an email with:
+1. Subject
+2. Greeting
+3. Introduction
+4. Main Message
+5. Closing
+6. Professional Signature
+
+Maintain a polite and professional tone.
+
+
+Version 3: Advanced Prompt
+
+Act as an experienced corporate communication specialist.
+
+Write a clear, concise and professional email based on the given situation.
+
+Requirements:
+1. Create an appropriate subject line.
+2. Use a professional greeting.
+3. Clearly explain the purpose.
+4. Include all important details.
+5. Maintain a polite and respectful tone.
+6. End with a suitable closing.
+7. Avoid grammatical errors.
+8. Do not invent missing details.
+
+
+Evaluation Criteria:
+1. Professionalism
+2. Clarity
+3. Grammar
+4. Completeness
+5. Relevance

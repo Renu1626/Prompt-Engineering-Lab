@@ -1,0 +1,52 @@
+PROMPT ENGINEERING LAB
+TASK 2: DATA EXTRACTION
+
+Version 1: Basic Prompt
+
+Extract important information from the given text.
+Present the extracted information in JSON format.
+
+
+Version 2: Structured Prompt
+
+Read the given text carefully.
+Extract the following fields:
+1. Person Name
+2. Organization
+3. Date
+4. Location
+5. Event
+6. Important Details
+
+Return the result in valid JSON format.
+If information is missing, use null.
+
+
+Version 3: Advanced Prompt
+
+Act as a professional data extraction assistant.
+
+Analyze the input text and identify all relevant entities and facts.
+
+Extract:
+- Person names
+- Organization names
+- Dates
+- Locations
+- Events
+- Important numerical information
+
+Rules:
+1. Return only valid JSON.
+2. Use clear field names.
+3. Do not invent missing information.
+4. Use null for unavailable values.
+5. Preserve the original meaning.
+6. Ensure the JSON is properly formatted.
+
+
+Evaluation Criteria:
+1. Accuracy
+2. Completeness
+3. JSON Validity
+4. Consistency
